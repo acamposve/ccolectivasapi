@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ccolectivasapi.application/ccolectivasapi.application.csproj" />
+  <Project Path="ccolectivasapi.domain/ccolectivasapi.domain.csproj" />
+  <Project Path="ccolectivasapi.infrastructure/ccolectivasapi.infrastructure.csproj" />
+  <Project Path="ccolectivasapi/ccolectivasapi.csproj" />
+</Solution>

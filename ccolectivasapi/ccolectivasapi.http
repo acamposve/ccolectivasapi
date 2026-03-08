@@ -1,0 +1,6 @@
+@ccolectivasapi_HostAddress = http://localhost:5173
+
+GET {{ccolectivasapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
